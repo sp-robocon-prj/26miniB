@@ -1,9 +1,8 @@
 idf_component_register(
     SRCS
         "src/main.cpp"
+
     INCLUDE_DIRS
         "."
-        "src/twai"
-    REQUIRES
-        twai
+        "${CMAKE_CURRENT_LIST_DIR}/../../include"
 )
