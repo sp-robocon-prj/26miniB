@@ -14,10 +14,11 @@ TWAI_Frame read_data;
 extern "C" void app_main(){
     twai_setup(GPIO_NUM_5,GPIO_NUM_4,500*1000,5,set_uint8_t);
     //twai_setup(txのピン,rxのピン,ビットレート,送信キューの深さ(大きさ),受け取る型)
+    //ledcWrite()
     while (1) {
         ///*
         if(twai_read(&read_data)){
-            ESP_LOGI(TAG,"read=%d,%d,%d,%d,%d,%d,%d,%d,%d",
+            ESP_LOGI(TAG,"read=%d,%d,%d,%d,%d,%d,%d,%d",
                 read_data.data[0],
                 read_data.data[1],
                 read_data.data[2],
@@ -32,13 +33,13 @@ extern "C" void app_main(){
             ESP_LOGI(TAG,"No data");
         }
         //*/
-        
+        ESP_LOGI(TAG,"end");
         vTaskDelay(pdMS_TO_TICKS(3));
     }
 
 }
 
- /*
+ 
     class oto{
         public:
         void note(int octave,int musical_scale){
@@ -60,7 +61,7 @@ extern "C" void app_main(){
         uint8_t bit;
         int BPM;
         float sound;
-    };*/
+    };
     //kani
 
  
