@@ -1,0 +1,54 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\hinatyan\\Documents\\ESP_project\\pc_controller\\pc_Controller\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{CFFC57F5-7C1C-F967-F3AC-28A713C8B83B}|pc_Controller\\pc_Controller.csproj|c:\\users\\hinatyan\\documents\\esp_project\\pc_controller\\pc_controller\\pc_controller\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CFFC57F5-7C1C-F967-F3AC-28A713C8B83B}|pc_Controller\\pc_Controller.csproj|solutionrelative:pc_controller\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CFFC57F5-7C1C-F967-F3AC-28A713C8B83B}|pc_Controller\\pc_Controller.csproj|c:\\users\\hinatyan\\documents\\esp_project\\pc_controller\\pc_controller\\pc_controller\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{CFFC57F5-7C1C-F967-F3AC-28A713C8B83B}|pc_Controller\\pc_Controller.csproj|solutionrelative:pc_controller\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\hinatyan\\Documents\\ESP_project\\pc_controller\\pc_Controller\\pc_Controller\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "pc_Controller\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\hinatyan\\Documents\\ESP_project\\pc_controller\\pc_Controller\\pc_Controller\\MainWindow.xaml.cs",
+              "RelativeToolTip": "pc_Controller\\MainWindow.xaml.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAcwCQAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-22T05:31:48.033Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\hinatyan\\Documents\\ESP_project\\pc_controller\\pc_Controller\\pc_Controller\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "pc_Controller\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\hinatyan\\Documents\\ESP_project\\pc_controller\\pc_Controller\\pc_Controller\\MainWindow.xaml",
+              "RelativeToolTip": "pc_Controller\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-12-22T05:36:28.062Z",
+              "OwnerCaption": "%2"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

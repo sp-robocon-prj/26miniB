@@ -1,0 +1,28 @@
+﻿<Window x:Class="pc_Controller.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:pc_Controller"
+        mc:Ignorable="d"
+        Title="MainWindowだよ" Height="450" Width="800">
+    
+    <Grid MouseMove="mousemove">
+        <TextBlock
+            x:Name="kani"
+            Text="0"
+            FontSize="30"
+            FontWeight="Bold"
+            Foreground="Black"/>
+        <Canvas x:Name="main_canvas">
+            <Rectangle x:Name="ebi"
+                       Width="50"
+                       Height="50"
+                       Fill="Blue"
+                       Canvas.Left="200"
+                       Canvas.Top="100"/>
+            
+        </Canvas>
+    </Grid>
+</Window>
+
