@@ -2,11 +2,13 @@
 #include <stdio.h>
 #include "esp_log.h"
 #include "twai/twai.h"
+#include "I2C/I2C.h"
 #include "freertos/FreeRTOS.h"
 #include "freertos/task.h"
 #include "wifi\ESPIDF\common_components\wifi_controller\include\wifi_controller.h"
 #include "Arduino.h"
 #include <cmath>
+#include "driver\i2c_master.h"
 static const char *TAG = "MAIN";//シリアルを発信している場所を示す
 uint8_t kani[8]={0,1,2,3,4,5,6,7};
 unsigned long count = 0;

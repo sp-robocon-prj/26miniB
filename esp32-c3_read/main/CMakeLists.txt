@@ -6,4 +6,6 @@ idf_component_register(
         "."
         "${CMAKE_CURRENT_LIST_DIR}/../../include"
     REQUIRES driver
+             esp_driver_twai
+             nvs_flash
 )
